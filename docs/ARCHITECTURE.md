@@ -1,6 +1,6 @@
 # Data Engineering Resources - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 8a9bd36d4*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -17,13 +17,9 @@ drafted, so this document makes no claim about which passages were AI-assisted.
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    A["Author - Markdown editing"] -->|curates| B["README.md - GitHub-flavoured Markdown"]
-    B -->|renders as| C["Repository page - GitHub web UI"]
-    B -->|links out to| D["Vendor docs and tools - HTTPS pages"]
-    E["Reader - Browser"] -->|reads| C
-```
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
+
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 - The author edits one file; GitHub renders it; readers follow links out to vendor documentation.
 
