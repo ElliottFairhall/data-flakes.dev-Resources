@@ -24,8 +24,8 @@ A selection of end-to-end data engineering projects demonstrating the practical 
 
 ### [TechTrend Database](https://github.com/ElliottFairhall/techtrend-database) 🏬
 
-A production-grade Snowflake data warehouse for a technology retailer. Features medallion architecture, Kimball
-dimensional modelling (SCD Type 2), and automated ETL orchestration.
+A learning project: a Snowflake data warehouse design for a fictional technology retailer. Features medallion
+architecture, Kimball dimensional modelling (SCD Type 2), and automated ETL orchestration.
 
 ### [London Lions Analytics](https://github.com/ElliottFairhall/london-lions-analytics) 🦁
 
