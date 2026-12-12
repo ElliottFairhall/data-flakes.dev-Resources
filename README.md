@@ -29,8 +29,8 @@ dimensional modelling (SCD Type 2), and automated ETL orchestration.
 
 ### [London Lions Analytics](https://github.com/ElliottFairhall/london-lions-analytics) 🦁
 
-High-ambition Snowflake analytics platform for a professional sports club. Implements automated Python/Kaggle ingestion,
-MD5 change detection, and a Single Player View (SPV) scouting dashboard.
+A learning project for a fictional football club: Python/Kaggle ingestion, MD5 change detection and a Single Player View
+(SPV) design.
 
 ### [SecureLife Database](https://github.com/ElliottFairhall/securelife-database) 🛡️
 
@@ -63,9 +63,6 @@ ______________________________________________________________________
 - **Course Catalogue**: Explore a variety of courses tailored to different roles and skill levels.
   [learn.snowflake.com](https://learn.snowflake.com/en/courses/)
 
-- **Coursera Professional Certificate**: Snowflake for Data Science and Engineering professional certificate programme.
-  [coursera.org](https://www.coursera.org/professional-certificates/snowflake-data-science-engineering)
-
 - **Data Cloud Academy for Data Engineering**: Specialised training focusing on data engineering workflows in Snowflake.
   [snowflake.com](https://www.snowflake.com/en/resources/learn/training/)
 
@@ -81,16 +78,13 @@ ______________________________________________________________________
 ## Developer Resources 💻
 
 - **Developer Resources**: Access tutorials, eBooks, and blogs to build applications on Snowflake.
-  [snowflake.com](https://www.snowflake.com/developers-2/resources/)
+  [snowflake.com](https://www.snowflake.com/en/developers/)
 
 - **Snowflake Notebooks**: An interactive development environment for data and AI teams.
   [snowflake.com](https://www.snowflake.com/en/data-cloud/notebooks/)
 
 - **Snowflake Engineering Blog**: Technical insights and best practices from Snowflake's engineering team.
   [snowflake.com/engineering-blog](https://www.snowflake.com/engineering-blog/)
-
-- **Essential Guide to Data Engineering**: Comprehensive eBook covering modern data engineering practices with
-  Snowflake. [snowflake.com](https://www.snowflake.com/resource/essential-guide-to-data-engineering/)
 
 ## Community and Support 🤝
 
@@ -144,14 +138,8 @@ with built-in testing and documentation.
 
 ### Best Practices (2025) 🛠️
 
-- **dbt Best Practices Guide**: Essential patterns for production dbt projects including environment management, access
-  control, and incremental models. [Medium - September 2025](https://medium.com/geekculture/dbt-best-practices-2025)
-
-- **DataCamp dbt Tutorial**: Comprehensive guide covering dbt fundamentals, testing, documentation, and CI/CD
-  integration. [datacamp.com - August 2025](https://www.datacamp.com/tutorial/dbt-tutorial)
-
-- **Datafold dbt Best Practices**: Industry-standard patterns for dbt project organization, naming conventions, and code
-  quality. [datafold.com](https://www.datafold.com/blog/dbt-best-practices)
+- **dbt Best Practices**: Official guidance on structuring and running dbt projects.
+  [docs.getdbt.com](https://docs.getdbt.com/best-practices)
 
 ### Key Topics 📖
 
@@ -181,7 +169,6 @@ this space.
 **Resources**:
 
 - **Official Documentation**: [docs.greatexpectations.io](https://docs.greatexpectations.io/)
-- **Getting Started Guide**: [greatexpectations.io/get-started](https://greatexpectations.io/get-started/)
 
 ### Soda Core ⚡
 
@@ -198,13 +185,6 @@ this space.
 
 - **Official Documentation**: [docs.soda.io](https://docs.soda.io/)
 - **Soda Core GitHub**: [github.com/sodadata/soda-core](https://github.com/sodadata/soda-core)
-
-### Comparison & Selection 🔍
-
-- **Comparison Article (2025)**: Detailed analysis of Great Expectations vs Soda Core.
-  [medium.com](https://medium.com/data-quality-tools-2025)
-- **Data Quality Landscape (2026)**: Overview of modern data quality tools and practices.
-  [towardsdatascience.com](https://towardsdatascience.com/data-quality-landscape-2026)
 
 ______________________________________________________________________
 
@@ -233,11 +213,10 @@ practices.
 **Resources**:
 
 - **Official Documentation**: [pandas.pydata.org](https://pandas.pydata.org/)
-- **Pandas 2025 Evolution**: [realpython.com/pandas-2025](https://realpython.com/pandas-2025)
 
 ### Polars ⚡
 
-**Overview**: Rust-backed DataFrame library focused on speed and efficiency, raised €18M Series A in September 2025.
+**Overview**: Rust-backed DataFrame library focused on speed and efficiency.
 
 **Key Features**:
 
@@ -256,10 +235,6 @@ practices.
 **Resources**:
 
 - **Official Documentation**: [pola-rs.github.io/polars](https://pola-rs.github.io/polars/)
-- **Pandas vs Polars (2025)**: Performance comparisons and migration guides.
-  [towardsdatascience.com](https://towardsdatascience.com/pandas-vs-polars-2025)
-- **Polars Announcement**: €18M Series A funding (September 2025).
-  [techcrunch.com](https://techcrunch.com/polars-funding)
 
 ### When to Use Which? 🤔
 
@@ -313,8 +288,6 @@ Moving data from sources to your warehouse efficiently and reliably.
 - **Official Website**: [fivetran.com](https://fivetran.com/)
 - **Documentation**: [fivetran.com/docs](https://fivetran.com/docs)
 
-**Comparison**: [Airbyte vs Fivetran (2025)](https://airbyte.com/blog/airbyte-vs-fivetran)
-
 ### Workflow Orchestration 🎼
 
 Coordinating and scheduling complex data pipelines.
@@ -355,8 +328,6 @@ Coordinating and scheduling complex data pipelines.
 - **Official Website**: [dagster.io](https://dagster.io/)
 - **Documentation**: [docs.dagster.io](https://docs.dagster.io/)
 
-**Comparison**: [Airflow vs Dagster (2025)](https://dagster.io/blog/airflow-vs-dagster)
-
 ### Integration Strategy 💡
 
 These tools work together in the modern data stack:
@@ -375,3 +346,7 @@ valid. We make no representations or warranties of any kind, express or implied,
 reliability, suitability, or availability with respect to the website or the information, products, services, or related
 graphics contained on the website for any purpose. Any reliance you place on such information is therefore strictly at
 your own risk.*
+
+______________________________________________________________________
+
+More projects on [Data Flakes](https://www.data-flakes.dev/projects/).
