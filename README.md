@@ -104,6 +104,10 @@ ______________________________________________________________________
 - **Openflow**: Snowflake's data integration service for moving data into Snowflake.
   [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/data-integration/openflow/about)
 
+- **Cortex Code (CoCo)**: Snowflake's AI agent for data work, available in Snowsight, as a desktop app and as a
+  command-line tool. The command-line tool is not available on standard trial accounts; Snowflake offers a separate
+  trial. [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code)
+
 - **Snowflake CLI**: Run SQL, deploy projects and manage connections from the command line.
   [docs.snowflake.com](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)
 
@@ -164,8 +168,14 @@ with built-in testing and documentation.
 
 ### dbt Fusion 🚀
 
-- **dbt Fusion engine**: A rewrite of dbt's runtime in Rust. Check dbt's documentation for its current status.
-  [github.com](https://github.com/dbt-labs/dbt-fusion)
+- **dbt Core v2**: The Fusion engine runtime, open-sourced under Apache 2.0 as dbt Core v2.0. It was announced as an
+  alpha on 1 June 2026, and the repository now tags v2.0.15 as a full release.
+  [github.com](https://github.com/dbt-labs/dbt-core)
+
+- **dbt Fusion engine**: A rewrite of dbt's runtime in Rust. [github.com](https://github.com/dbt-labs/dbt-fusion)
+
+- **Fivetran and dbt Labs**: The two companies completed their merger on 1 June 2026.
+  [getdbt.com](https://www.getdbt.com/blog/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents)
 
 - **Fusion on Snowflake**: dbt Projects on Snowflake has supported the Fusion engine since May 2026.
   [docs.snowflake.com](https://docs.snowflake.com/en/release-notes/2026/other/2026-05-19-dbt-projects-on-snowflake-updates)
@@ -354,7 +364,8 @@ Moving data from sources to your warehouse efficiently and reliably.
 
 #### Fivetran
 
-**Overview**: Fully managed ELT platform with a large catalogue of pre-built connectors.
+**Overview**: Fully managed ELT platform with a large catalogue of pre-built connectors. Fivetran merged with dbt Labs
+in June 2026.
 
 **Strengths**:
 
@@ -387,7 +398,9 @@ Coordinating and scheduling complex data pipelines.
 
 #### Apache Airflow
 
-**Overview**: Task-centric workflow orchestration platform, the established industry standard.
+**Overview**: Task-centric workflow orchestration platform, the established industry standard. Airflow 2 reached end of
+life on 22 April 2026, so Airflow 3 is the supported line
+([supported versions](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html)).
 
 **Strengths**:
 
