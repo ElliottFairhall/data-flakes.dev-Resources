@@ -7,6 +7,9 @@
 A curated collection of essential resources for modern data engineering, covering Snowflake, dbt, data quality tools,
 Python libraries, and the modern data stack.
 
+Last reviewed: 27 December 2026. Tool licences, ownership and versions change often; check a project's own site before
+relying on anything here.
+
 ______________________________________________________________________
 
 ## Table of Contents
@@ -93,6 +96,17 @@ ______________________________________________________________________
 - **Snowflake Engineering Blog**: Technical insights and best practices from Snowflake's engineering team.
   [snowflake.com/engineering-blog](https://www.snowflake.com/engineering-blog/)
 
+## Platform Features 🧊
+
+- **Iceberg Tables**: Snowflake reads and writes Apache Iceberg tables, so other engines can share the same data.
+  [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/tables-iceberg)
+
+- **Openflow**: Snowflake's data integration service for moving data into Snowflake.
+  [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/data-integration/openflow/about)
+
+- **Snowflake CLI**: Run SQL, deploy projects and manage connections from the command line.
+  [docs.snowflake.com](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)
+
 ## Community and Support 🤝
 
 - **Snowflake Community**: Join user groups and connect with other data professionals.
@@ -143,10 +157,18 @@ with built-in testing and documentation.
 - **dbt with Snowflake Quickstart**: Official guide for setting up dbt with Snowflake.
   [docs.getdbt.com](https://docs.getdbt.com/quickstarts/snowflake)
 
-### Best Practices (2025) 🛠️
+### Best Practices 🛠️
 
 - **dbt Best Practices**: Official guidance on structuring and running dbt projects.
   [docs.getdbt.com](https://docs.getdbt.com/best-practices)
+
+### dbt Fusion 🚀
+
+- **dbt Fusion engine**: A rewrite of dbt's runtime in Rust. Check dbt's documentation for its current status.
+  [github.com](https://github.com/dbt-labs/dbt-fusion)
+
+- **Fusion on Snowflake**: dbt Projects on Snowflake has supported the Fusion engine since May 2026.
+  [docs.snowflake.com](https://docs.snowflake.com/en/release-notes/2026/other/2026-05-19-dbt-projects-on-snowflake-updates)
 
 ### Testing and Quality 🧪
 
@@ -186,8 +208,9 @@ ______________________________________________________________________
 
 ## Data Quality Tools
 
-Ensuring data quality is critical for reliable analytics and decision-making. Two leading open-source tools dominate
-this space.
+Ensuring data quality is critical for reliable analytics and decision-making. Two tools are widely used for it. Check
+each one's licence before adopting it, as both have changed hands or terms in 2026. dbt's own tests cover many checks
+without a separate tool.
 
 ### Great Expectations 🎯
 
@@ -200,9 +223,13 @@ this space.
 
 **Best For**: Complex validation logic, Python-centric teams, custom expectations
 
+**Status**: GX Core is Apache-2.0 licensed. GX Cloud was sold to FICO, and Fivetran announced in May 2026 that it would
+steward GX Core.
+
 **Resources**:
 
 - **Official Documentation**: [docs.greatexpectations.io](https://docs.greatexpectations.io/)
+- **GX Core GitHub**: [github.com/fivetran/great_expectations](https://github.com/fivetran/great_expectations)
 
 ### Soda Core ⚡
 
@@ -215,6 +242,8 @@ this space.
 
 **Best For**: Quick setup, SQL-focused teams, real-time monitoring
 
+**Status**: Soda Core is source-available under the Elastic License 2.0, not an open-source licence.
+
 **Resources**:
 
 - **Official Documentation**: [docs.soda.io](https://docs.soda.io/)
@@ -224,14 +253,15 @@ ______________________________________________________________________
 
 ## Python Data Engineering Libraries
 
-Python remains the dominant language for data engineering. Two libraries compete for DataFrame operations.
+Python remains the dominant language for data engineering. Three tools overlap for local data processing: Pandas, Polars
+and DuckDB.
 
 ### Pandas 🐼
 
 **Overview**: The established standard for data manipulation in Python, continuously evolving with modern best
 practices.
 
-**2025 Evolution**:
+**Recent changes**: pandas 3.0 (January 2026) made Copy-on-Write the default.
 
 - **Copy-on-Write (CoW)**: Default behaviour improving performance and memory efficiency
 - **Enhanced type support**: Better integration with Arrow and Parquet
@@ -270,10 +300,28 @@ practices.
 
 - **Official Documentation**: [pola-rs.github.io/polars](https://pola-rs.github.io/polars/)
 
+### DuckDB 🦆
+
+**Overview**: An in-process analytical SQL database, like SQLite but built for analytics. It queries Parquet and CSV
+files and DataFrames directly from Python.
+
+**Best For**:
+
+- SQL-first analysis of local files
+- Joins and aggregations over data too large for Pandas
+- Testing SQL pipelines without a warehouse, as the dbt Composite Models project does
+
+**Resources**:
+
+- **Official Documentation**: [duckdb.org](https://duckdb.org/docs/)
+
 ### When to Use Which? 🤔
 
 - **Use Pandas**: Data exploration, ML pipelines, small-to-medium datasets, team familiarity
 - **Use Polars**: Production ETL, large datasets, performance-critical operations, new projects
+- **Use DuckDB**: SQL-first analysis, multi-table joins and aggregations, local testing of warehouse SQL
+
+Published benchmarks of these three conflict, so test on your own data.
 
 ______________________________________________________________________
 
@@ -287,7 +335,7 @@ Moving data from sources to your warehouse efficiently and reliably.
 
 #### Airbyte
 
-**Overview**: Open-source data integration platform with 600+ connectors.
+**Overview**: Open-source data integration platform with a large catalogue of connectors.
 
 **Strengths**:
 
@@ -306,14 +354,13 @@ Moving data from sources to your warehouse efficiently and reliably.
 
 #### Fivetran
 
-**Overview**: Fully managed ELT platform with 500+ pre-built connectors.
+**Overview**: Fully managed ELT platform with a large catalogue of pre-built connectors.
 
 **Strengths**:
 
 - Zero-maintenance managed service
 - Automatic schema drift detection and migration
 - Enterprise-grade security and compliance
-- 15-minute initial sync for most sources
 
 **Best For**: Enterprise teams, rapid deployment, minimal maintenance overhead
 
@@ -321,6 +368,18 @@ Moving data from sources to your warehouse efficiently and reliably.
 
 - **Official Website**: [fivetran.com](https://fivetran.com/)
 - **Documentation**: [fivetran.com/docs](https://fivetran.com/docs)
+
+#### dlt
+
+**Overview**: An open-source Python library (Apache-2.0) that loads data from APIs, files and databases into a warehouse
+such as Snowflake. It is a library you run inside your own code, not a hosted service.
+
+**Best For**: Python teams, custom sources, pipelines kept in version control
+
+**Resources**:
+
+- **Documentation**: [dlthub.com](https://dlthub.com/docs/intro)
+- **GitHub**: [github.com/dlt-hub/dlt](https://github.com/dlt-hub/dlt)
 
 ### Workflow Orchestration 🎼
 
@@ -342,11 +401,13 @@ Coordinating and scheduling complex data pipelines.
 **Resources**:
 
 - **Official Website**: [airflow.apache.org](https://airflow.apache.org/)
-- **Documentation**: [airflow.apache.org/docs](https://airflow.apache.org/docs/)
+- **Documentation (Airflow 3)**:
+  [airflow.apache.org/docs](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
 
 #### Dagster
 
-**Overview**: Asset-centric orchestration platform focused on data asset management.
+**Overview**: Asset-centric orchestration platform focused on data asset management. In July 2026 Prefect agreed to
+acquire Dagster Labs; Dagster says it keeps its name, open-source licence and roadmap.
 
 **Strengths**:
 
@@ -362,15 +423,26 @@ Coordinating and scheduling complex data pipelines.
 - **Official Website**: [dagster.io](https://dagster.io/)
 - **Documentation**: [docs.dagster.io](https://docs.dagster.io/)
 
+#### Prefect
+
+**Overview**: Python-first workflow orchestration (Apache-2.0). Write ordinary Python functions and Prefect handles
+scheduling, retries and monitoring.
+
+**Best For**: Teams that already write plain Python and want little framework overhead
+
+**Resources**:
+
+- **Official Website**: [prefect.io](https://www.prefect.io/)
+
 ### Integration Strategy 💡
 
 These tools work together in the modern data stack:
 
-1. **Ingestion**: Airbyte/Fivetran → Snowflake
+1. **Ingestion**: Airbyte/Fivetran/dlt → Snowflake
 2. **Transformation**: dbt within Snowflake
-3. **Orchestration**: Airflow/Dagster coordinates the pipeline
-4. **Quality**: Great Expectations/Soda validates data
-5. **Analysis**: Pandas/Polars for custom processing
+3. **Orchestration**: Airflow/Dagster/Prefect coordinates the pipeline
+4. **Quality**: dbt tests, with Great Expectations/Soda where more is needed
+5. **Analysis**: Pandas/Polars/DuckDB for custom processing
 
 ______________________________________________________________________
 
