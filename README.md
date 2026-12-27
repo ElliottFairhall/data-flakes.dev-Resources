@@ -37,6 +37,13 @@ A learning project for a fictional football club: Python/Kaggle ingestion, MD5 c
 Single Customer View (SCV) implementation for the insurance sector. Focuses on cross-product data integration, robust
 data governance, and UK-specific fiscal standardisation.
 
+### [dbt Composite Models](https://github.com/ElliottFairhall/dbt-composite-models) 📊
+
+A learning project: a source-agnostic dbt model set for Snowflake, split into 31 projects by business domain. It builds
+history, dimensions, facts and 176 reports from staging tables, and can be tested on DuckDB without an account or
+deployed to Snowflake. See its
+[deployment guide](https://github.com/ElliottFairhall/dbt-composite-models/blob/main/docs/DEPLOYMENT.md).
+
 ______________________________________________________________________
 
 ## Snowflake Resources
@@ -140,6 +147,33 @@ with built-in testing and documentation.
 
 - **dbt Best Practices**: Official guidance on structuring and running dbt projects.
   [docs.getdbt.com](https://docs.getdbt.com/best-practices)
+
+### Testing and Quality 🧪
+
+- **Unit Tests**: Test model logic against fixed inputs before it runs on real data.
+  [docs.getdbt.com](https://docs.getdbt.com/docs/build/unit-tests)
+
+- **dbt-duckdb**: The DuckDB adapter, for building and testing a project locally without a warehouse.
+  [github.com](https://github.com/duckdb/dbt-duckdb)
+
+- **dbt-bouncer**: Checks that a project follows your conventions, such as descriptions, tests and naming, from its
+  artefacts. [godatadriven.github.io](https://godatadriven.github.io/dbt-bouncer/)
+
+- **SQLFluff**: A linter and formatter for SQL, with a dbt templater. [docs.sqlfluff.com](https://docs.sqlfluff.com/)
+
+### Packages and Snowflake 🧩
+
+- **dbt_utils**: The standard package of macros and generic tests.
+  [hub.getdbt.com](https://hub.getdbt.com/dbt-labs/dbt_utils/latest/)
+
+- **Incremental Models**: How dbt builds only new or changed rows.
+  [docs.getdbt.com](https://docs.getdbt.com/docs/build/incremental-models)
+
+- **dbt Projects on Snowflake**: Run a dbt project as an object inside Snowflake and schedule it with tasks.
+  [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/data-engineering/dbt-projects-on-snowflake)
+
+- **Dynamic Tables**: Tables that Snowflake keeps up to date from a query, an alternative to incremental models.
+  [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/dynamic-tables-about)
 
 ### Key Topics 📖
 
