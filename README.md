@@ -25,22 +25,22 @@ ______________________________________________________________________
 
 A selection of end-to-end data engineering projects demonstrating the practical application of the modern data stack.
 
-### [TechTrend Database](https://github.com/ElliottFairhall/techtrend-database) 🏬
+### [TechTrend Database](https://github.com/ElliottFairhall/techtrend-database)
 
 A learning project: a Snowflake data warehouse design for a fictional technology retailer. Features medallion
 architecture, Kimball dimensional modelling (SCD Type 2), and automated ETL orchestration.
 
-### [London Lions Analytics](https://github.com/ElliottFairhall/london-lions-analytics) 🦁
+### [London Lions Analytics](https://github.com/ElliottFairhall/london-lions-analytics)
 
 A learning project for a fictional football club: Python/Kaggle ingestion, MD5 change detection and a Single Player View
 (SPV) design.
 
-### [SecureLife Database](https://github.com/ElliottFairhall/securelife-database) 🛡️
+### [SecureLife Database](https://github.com/ElliottFairhall/securelife-database)
 
-Single Customer View (SCV) implementation for the insurance sector. Focuses on cross-product data integration, robust
-data governance, and UK-specific fiscal standardisation.
+Single Customer View (SCV) implementation for the insurance sector. Focuses on cross-product data integration, data
+governance, and UK-specific fiscal standardisation.
 
-### [dbt Composite Models](https://github.com/ElliottFairhall/dbt-composite-models) 📊
+### [dbt Composite Models](https://github.com/ElliottFairhall/dbt-composite-models)
 
 A learning project: a source-agnostic dbt model set for Snowflake, split into 31 projects by business domain. It builds
 history, dimensions, facts and 176 reports from staging tables, and can be tested on DuckDB without an account or
@@ -51,7 +51,7 @@ ______________________________________________________________________
 
 ## Snowflake Resources
 
-## Official Documentation 📚
+## Official Documentation
 
 - **Snowflake Documentation**: Comprehensive guides and references for all Snowflake features.
   [docs.snowflake.com](https://docs.snowflake.com/en/)
@@ -62,7 +62,7 @@ ______________________________________________________________________
 - **Key Concepts & Architecture**: Overview of Snowflake's architecture and key concepts.
   [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/intro-key-concepts)
 
-## Training and Education 🎓
+## Training and Education
 
 - **Snowflake University**: Offers on-demand courses and instructor-led training to help you and your team excel.
   [snowflake.com](https://www.snowflake.com/en/resources/learn/training/)
@@ -76,7 +76,7 @@ ______________________________________________________________________
 - **Data Cloud Academy for Data Engineering**: Specialised training focusing on data engineering workflows in Snowflake.
   [snowflake.com](https://www.snowflake.com/en/resources/learn/training/)
 
-## Snowflake Northstar Programme 🌟
+## Snowflake Northstar Programme
 
 - **Northstar Education**: The Snowflake Northstar Builder Education programme offers online, self-paced courses,
   in-person workshops, and virtual hands-on labs to upskill on Snowflake.
@@ -85,7 +85,7 @@ ______________________________________________________________________
 - **Northstar Builder Workshops**: Instructor-led labs, live demos of Snowflake features, and face time with Snowflake
   experts. [snowflake.com](https://www.snowflake.com/northstar-builder-workshops/)
 
-## Developer Resources 💻
+## Developer Resources
 
 - **Developer Resources**: Access tutorials, eBooks, and blogs to build applications on Snowflake.
   [snowflake.com](https://www.snowflake.com/en/developers/)
@@ -96,7 +96,7 @@ ______________________________________________________________________
 - **Snowflake Engineering Blog**: Technical insights and best practices from Snowflake's engineering team.
   [snowflake.com/engineering-blog](https://www.snowflake.com/engineering-blog/)
 
-## Platform Features 🧊
+## Platform Features
 
 - **Iceberg Tables**: Snowflake reads and writes Apache Iceberg tables, so other engines can share the same data.
   [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/tables-iceberg)
@@ -111,7 +111,7 @@ ______________________________________________________________________
 - **Snowflake CLI**: Run SQL, deploy projects and manage connections from the command line.
   [docs.snowflake.com](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)
 
-## Community and Support 🤝
+## Community and Support
 
 - **Snowflake Community**: Join user groups and connect with other data professionals.
   [community.snowflake.com](https://community.snowflake.com/s/)
@@ -119,17 +119,17 @@ ______________________________________________________________________
 - **Resource Library**: Explore eBooks, guides, webinars, and more to empower your learning journey.
   [resources.snowflake.com](https://resources.snowflake.com/)
 
-## Best Practices 🛠️
+## Best Practices
 
 - **Optimising Resources**: Learn best practices for optimising resources and performance in Snowflake.
   [snowflake.com](https://www.snowflake.com/en/blog/10-best-practices-every-snowflake-admin-can-do-to-optimize-resources/)
 
-## Tutorials 📖
+## Tutorials
 
 - **Introduction to Snowflake for Beginners**: A comprehensive tutorial covering Snowflake's architecture and key
   features. [datacamp.com](https://www.datacamp.com/tutorial/introduction-to-snowflake-for-beginners)
 
-## YouTube Channels 📺
+## YouTube Channels
 
 - **Snowflake Developers**: Official channel offering product tips, demos, and tutorials created by builders, for
   builders. [youtube.com](https://www.youtube.com/@snowflakedevelopers)
@@ -140,7 +140,7 @@ ______________________________________________________________________
 - **Snowflake Inc.**: Official Snowflake channel featuring webinars, case studies, and product announcements.
   [youtube.com](https://www.youtube.com/channel/UCs10x-muRrTQMJ4Ya-fmIlw)
 
-## Additional Resources 🔗
+## Additional Resources
 
 - **Snowflake Inc.**: Learn about Snowflake's history and recent developments.
   [en.wikipedia.org](https://en.wikipedia.org/wiki/Snowflake_Inc.)
@@ -151,22 +151,22 @@ ______________________________________________________________________
 
 ## dbt (Data Build Tool)
 
-dbt enables data analysts and engineers to transform data in their warehouse more effectively by writing modular SQL
-with built-in testing and documentation.
+dbt enables data analysts and engineers to transform data in their warehouse by writing modular SQL with built-in
+testing and documentation.
 
-### Official Documentation 📚
+### Official Documentation
 
 - **dbt Documentation**: Comprehensive guides for dbt Core and dbt Cloud. [docs.getdbt.com](https://docs.getdbt.com/)
 
 - **dbt with Snowflake Quickstart**: Official guide for setting up dbt with Snowflake.
   [docs.getdbt.com](https://docs.getdbt.com/quickstarts/snowflake)
 
-### Best Practices 🛠️
+### Best Practices
 
 - **dbt Best Practices**: Official guidance on structuring and running dbt projects.
   [docs.getdbt.com](https://docs.getdbt.com/best-practices)
 
-### dbt Fusion 🚀
+### dbt Fusion
 
 - **dbt Core v2**: The Fusion engine runtime, open-sourced under Apache 2.0 as dbt Core v2.0. It was announced as an
   alpha on 1 June 2026, and the repository now tags v2.0.15 as a full release.
@@ -180,7 +180,7 @@ with built-in testing and documentation.
 - **Fusion on Snowflake**: dbt Projects on Snowflake has supported the Fusion engine since May 2026.
   [docs.snowflake.com](https://docs.snowflake.com/en/release-notes/2026/other/2026-05-19-dbt-projects-on-snowflake-updates)
 
-### Testing and Quality 🧪
+### Testing and Quality
 
 - **Unit Tests**: Test model logic against fixed inputs before it runs on real data.
   [docs.getdbt.com](https://docs.getdbt.com/docs/build/unit-tests)
@@ -193,7 +193,7 @@ with built-in testing and documentation.
 
 - **SQLFluff**: A linter and formatter for SQL, with a dbt templater. [docs.sqlfluff.com](https://docs.sqlfluff.com/)
 
-### Packages and Snowflake 🧩
+### Packages and Snowflake
 
 - **dbt_utils**: The standard package of macros and generic tests.
   [hub.getdbt.com](https://hub.getdbt.com/dbt-labs/dbt_utils/latest/)
@@ -207,7 +207,7 @@ with built-in testing and documentation.
 - **Dynamic Tables**: Tables that Snowflake keeps up to date from a query, an alternative to incremental models.
   [docs.snowflake.com](https://docs.snowflake.com/en/user-guide/dynamic-tables-about)
 
-### Key Topics 📖
+### Key Topics
 
 - **Environment Management**: Separate development, staging, and production environments
 - **Incremental Models**: Efficient processing of only new or changed data
@@ -222,7 +222,7 @@ Ensuring data quality is critical for reliable analytics and decision-making. Tw
 each one's licence before adopting it, as both have changed hands or terms in 2026. dbt's own tests cover many checks
 without a separate tool.
 
-### Great Expectations 🎯
+### Great Expectations
 
 **Strengths**:
 
@@ -241,7 +241,7 @@ steward GX Core.
 - **Official Documentation**: [docs.greatexpectations.io](https://docs.greatexpectations.io/)
 - **GX Core GitHub**: [github.com/fivetran/great_expectations](https://github.com/fivetran/great_expectations)
 
-### Soda Core ⚡
+### Soda Core
 
 **Strengths**:
 
@@ -266,7 +266,7 @@ ______________________________________________________________________
 Python remains the dominant language for data engineering. Three tools overlap for local data processing: Pandas, Polars
 and DuckDB.
 
-### Pandas 🐼
+### Pandas
 
 **Overview**: The established standard for data manipulation in Python, continuously evolving with modern best
 practices.
@@ -288,14 +288,14 @@ practices.
 
 - **Official Documentation**: [pandas.pydata.org](https://pandas.pydata.org/)
 
-### Polars ⚡
+### Polars
 
 **Overview**: Rust-backed DataFrame library focused on speed and efficiency.
 
 **Key Features**:
 
-- **Multi-threaded execution**: Automatic parallelization of operations
-- **Lazy evaluation**: Query optimization before execution
+- **Multi-threaded execution**: Automatic parallelisation of operations
+- **Lazy evaluation**: Query optimisation before execution
 - **Arrow-native**: Zero-copy integration with other Arrow tools
 - **Memory efficiency**: Significantly lower memory footprint than Pandas
 
@@ -310,7 +310,7 @@ practices.
 
 - **Official Documentation**: [pola-rs.github.io/polars](https://pola-rs.github.io/polars/)
 
-### DuckDB 🦆
+### DuckDB
 
 **Overview**: An in-process analytical SQL database, like SQLite but built for analytics. It queries Parquet and CSV
 files and DataFrames directly from Python.
@@ -325,7 +325,7 @@ files and DataFrames directly from Python.
 
 - **Official Documentation**: [duckdb.org](https://duckdb.org/docs/)
 
-### When to Use Which? 🤔
+### When to Use Which?
 
 - **Use Pandas**: Data exploration, ML pipelines, small-to-medium datasets, team familiarity
 - **Use Polars**: Production ETL, large datasets, performance-critical operations, new projects
@@ -337,9 +337,9 @@ ______________________________________________________________________
 
 ## Modern Data Stack Tools
 
-The modern data stack emphasises modular, best-of-breed tools that integrate seamlessly.
+The modern data stack emphasises modular, best-of-breed tools that integrate with each other.
 
-### Data Integration 🔄
+### Data Integration
 
 Moving data from sources to your warehouse efficiently and reliably.
 
@@ -392,7 +392,7 @@ such as Snowflake. It is a library you run inside your own code, not a hosted se
 - **Documentation**: [dlthub.com](https://dlthub.com/docs/intro)
 - **GitHub**: [github.com/dlt-hub/dlt](https://github.com/dlt-hub/dlt)
 
-### Workflow Orchestration 🎼
+### Workflow Orchestration
 
 Coordinating and scheduling complex data pipelines.
 
@@ -447,7 +447,7 @@ scheduling, retries and monitoring.
 
 - **Official Website**: [prefect.io](https://www.prefect.io/)
 
-### Integration Strategy 💡
+### Integration Strategy
 
 These tools work together in the modern data stack:
 
